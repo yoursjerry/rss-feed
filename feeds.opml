@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Combined Digital Reading Library</title>
+    <dateCreated>Mon, 07 Dec 2026 10:20:00 +0530</dateCreated>
+  </head>
+  <body>
+    <outline text="Student &amp; General Explainers" title="Student &amp; General Explainers">
+      <outline type="rss" text="Science News Explores" title="Science News Explores" xmlUrl="https://www.snexplores.org/feed" htmlUrl="https://www.snexplores.org/"/>
+      <outline type="rss" text="Plus Magazine" title="Plus Magazine" xmlUrl="https://plus.maths.org/content/rss.xml" htmlUrl="https://plus.maths.org/"/>
+      <outline type="rss" text="APS Physics Magazine" title="APS Physics Magazine" xmlUrl="https://physics.aps.org/rss/recent.xml" htmlUrl="https://physics.aps.org/"/>
+      <outline type="rss" text="Nautilus" title="Nautilus" xmlUrl="https://nautil.us/feed/" htmlUrl="https://nautil.us/"/>
+      <outline type="rss" text="Undark" title="Undark" xmlUrl="https://undark.org/feed/" htmlUrl="https://undark.org/"/>
+      <outline type="rss" text="Ars Technica - Science" title="Ars Technica - Science" xmlUrl="https://feeds.arstechnica.com/arstechnica/science" htmlUrl="https://arstechnica.com/science/"/>
+      <outline type="rss" text="Physics World" title="Physics World" xmlUrl="https://physicsworld.com/feed/" htmlUrl="https://physicsworld.com/"/>
+      <outline type="rss" text="MIT Technology Review" title="MIT Technology Review" xmlUrl="https://www.technologyreview.com/feed/" htmlUrl="https://www.technologyreview.com/"/>
+      <outline type="rss" text="JSTOR Daily" title="JSTOR Daily" xmlUrl="https://daily.jstor.org/feed/" htmlUrl="https://daily.jstor.org/"/>
+      <outline type="rss" text="Smithsonian Magazine" title="Smithsonian Magazine" xmlUrl="https://www.smithsonianmag.com/rss/latest_articles/" htmlUrl="https://www.smithsonianmag.com/"/>
+      <outline type="rss" text="The Public Domain Review" title="The Public Domain Review" xmlUrl="https://publicdomainreview.org/rss.xml" htmlUrl="https://publicdomainreview.org/"/>
+      <outline type="rss" text="Atlas Obscura" title="Atlas Obscura" xmlUrl="https://www.atlasobscura.com/feeds/latest" htmlUrl="https://www.atlasobscura.com/"/>
+      <outline type="rss" text="Open Culture" title="Open Culture" xmlUrl="https://www.openculture.com/feed" htmlUrl="https://www.openculture.com/"/>
+    </outline>
+    <outline text="Scientific Journals and Publications" title="Scientific Journals and Publications">
+      <outline type="rss" text="Nature" title="Nature" xmlUrl="https://www.nature.com/nature.rss" htmlUrl="https://www.nature.com/nature/"/>
+      <outline type="rss" text="Science" title="Science" xmlUrl="https://www.science.org/rss/news_current.xml" htmlUrl="https://www.science.org/"/>
+      <outline type="rss" text="Proceedings of the National Academy of Sciences (PNAS)" title="Proceedings of the National Academy of Sciences (PNAS)" xmlUrl="https://www.pnas.org/rss/current.xml" htmlUrl="https://www.pnas.org/"/>
+      <outline type="rss" text="Nature Communications" title="Nature Communications" xmlUrl="https://www.nature.com/ncomms.rss" htmlUrl="https://www.nature.com/ncomms/"/>
+      <outline type="rss" text="Science Advances" title="Science Advances" xmlUrl="https://www.science.org/rss/scienceadvances.xml" htmlUrl="https://www.science.org/journal/sciadv"/>
+      <outline type="rss" text="Physical Review Letters" title="Physical Review Letters" xmlUrl="https://journals.aps.org/prl/rss" htmlUrl="https://journals.aps.org/prl/"/>
+      <outline type="rss" text="Nature Physics" title="Nature Physics" xmlUrl="https://www.nature.com/nphys.rss" htmlUrl="https://www.nature.com/nphys/"/>
+      <outline type="rss" text="Reviews of Modern Physics" title="Reviews of Modern Physics" xmlUrl="https://journals.aps.org/rmp/rss" htmlUrl="https://journals.aps.org/rmp/"/>
+      <outline type="rss" text="Journal of the American Chemical Society (JACS)" title="Journal of the American Chemical Society (JACS)" xmlUrl="https://pubs.acs.org/action/showFeed?type=etoc&amp;feed=rss&amp;journalCode=jacsat" htmlUrl="https://pubs.acs.org/journal/jacsat"/>
+      <outline type="rss" text="Nature Chemistry" title="Nature Chemistry" xmlUrl="https://www.nature.com/nchem.rss" htmlUrl="https://www.nature.com/nchem/"/>
+      <outline type="rss" text="Chemical Reviews" title="Chemical Reviews" xmlUrl="https://pubs.acs.org/action/showFeed?type=etoc&amp;feed=rss&amp;journalCode=chreay" htmlUrl="https://pubs.acs.org/journal/chreay"/>
+      <outline type="rss" text="Cell" title="Cell" xmlUrl="https://www.cell.com/cell/current.rss" htmlUrl="https://www.cell.com/cell/home"/>
+      <outline type="rss" text="Nature Genetics" title="Nature Genetics" xmlUrl="https://www.nature.com/ng.rss" htmlUrl="https://www.nature.com/ng/"/>
+      <outline type="rss" text="PLOS Biology" title="PLOS Biology" xmlUrl="https://journals.plos.org/plosbiology/feed/atom" htmlUrl="https://journals.plos.org/plosbiology/"/>
+      <outline type="rss" text="Nature Neuroscience" title="Nature Neuroscience" xmlUrl="https://www.nature.com/neuro.rss" htmlUrl="https://www.nature.com/neuro/"/>
+      <outline type="rss" text="Neuron" title="Neuron" xmlUrl="https://www.cell.com/neuron/current.rss" htmlUrl="https://www.cell.com/neuron/home"/>
+      <outline type="rss" text="The Lancet" title="The Lancet" xmlUrl="https://www.thelancet.com/rssfeed/lancet_current.xml" htmlUrl="https://www.thelancet.com/journals/lancet/home"/>
+      <outline type="rss" text="New England Journal of Medicine (NEJM)" title="New England Journal of Medicine (NEJM)" xmlUrl="https://www.nejm.org/action/showFeed?type=etoc&amp;feed=rss&amp;journalCode=nejm" htmlUrl="https://www.nejm.org/"/>
+      <outline type="rss" text="JAMA" title="JAMA" xmlUrl="https://jamanetwork.com/rss/site_3/67.xml" htmlUrl="https://jamanetwork.com/journals/jama"/>
+      <outline type="rss" text="The Astrophysical Journal" title="The Astrophysical Journal" xmlUrl="https://iopscience.iop.org/journal/0004-637X" htmlUrl="https://iopscience.iop.org/journal/0004-637X"/>
+      <outline type="rss" text="Astronomy &amp; Astrophysics" title="Astronomy &amp; Astrophysics" xmlUrl="https://www.aanda.org/rss" htmlUrl="https://www.aanda.org/"/>
+      <outline type="rss" text="Nature Geoscience" title="Nature Geoscience" xmlUrl="https://www.nature.com/ngeo.rss" htmlUrl="https://www.nature.com/ngeo/"/>
+      <outline type="rss" text="Geology" title="Geology" xmlUrl="https://pubs.geoscienceworld.org/gsa/geology/rss" htmlUrl="https://pubs.geoscienceworld.org/gsa/geology"/>
+      <outline type="rss" text="Communications of the ACM" title="Communications of the ACM" xmlUrl="https://cacm.acm.org/feed/" htmlUrl="https://cacm.acm.org/"/>
+      <outline type="rss" text="New Scientist" title="New Scientist" xmlUrl="https://www.newscientist.com/feed/home/" htmlUrl="https://www.newscientist.com/"/>
+      <outline type="rss" text="Science News" title="Science News" xmlUrl="https://www.sciencenews.org/feed" htmlUrl="https://www.sciencenews.org/"/>
+      <outline type="rss" text="Knowable Magazine" title="Knowable Magazine" xmlUrl="https://knowablemagazine.org/feed" htmlUrl="https://knowablemagazine.org/"/>
+    </outline>
+    <outline text="Science &amp; Discoveries" title="Science &amp; Discoveries">
+      <outline type="rss" text="Quanta Magazine" title="Quanta Magazine" xmlUrl="https://api.quantamagazine.org/feed/" htmlUrl="https://www.quantamagazine.org/"/>
+      <outline type="rss" text="Asimov Press" title="Asimov Press" xmlUrl="https://www.asimov.press/feed" htmlUrl="https://press.asimov.com/"/>
+      <outline type="rss" text="Our World in Data" title="Our World in Data" xmlUrl="https://ourworldindata.org/atom.xml" htmlUrl="https://ourworldindata.org/"/>
+      <outline type="rss" text="Works in Progress" title="Works in Progress" xmlUrl="https://www.worksinprogress.news/feed" htmlUrl="https://worksinprogress.co/"/>
+      <outline type="rss" text="Scientific American" title="Scientific American" xmlUrl="https://www.scientificamerican.com/platform/syndication/rss/" htmlUrl="https://www.scientificamerican.com/"/>
+    </outline>
+    <outline text="Psychology &amp; Philosophy" title="Psychology &amp; Philosophy">
+      <outline type="rss" text="Aeon" title="Aeon" xmlUrl="https://aeon.co/feed.rss" htmlUrl="https://aeon.co/"/>
+      <outline type="rss" text="Psyche" title="Psyche" xmlUrl="https://psyche.co/feed.rss" htmlUrl="https://psyche.co/"/>
+      <outline type="rss" text="Stanford Encyclopedia of Philosophy" title="Stanford Encyclopedia of Philosophy" xmlUrl="https://plato.stanford.edu/rss/sep.xml" htmlUrl="https://plato.stanford.edu/"/>
+      <outline type="rss" text="Edge" title="Edge" xmlUrl="https://www.edge.org/feed" htmlUrl="https://www.edge.org/"/>
+      <outline type="rss" text="The Marginalian" title="The Marginalian" xmlUrl="https://www.themarginalian.org/feed/" htmlUrl="https://www.themarginalian.org/"/>
+      <outline type="rss" text="Experimental History" title="Experimental History" xmlUrl="https://www.experimental-history.com/feed" htmlUrl="https://www.experimental-history.com/"/>
+    </outline>
+    <outline text="Literature &amp; Long-Form Essays" title="Literature &amp; Long-Form Essays">
+      <outline type="rss" text="Longreads" title="Longreads" xmlUrl="https://longreads.com/feed/" htmlUrl="https://longreads.com/"/>
+      <outline type="rss" text="Public Books" title="Public Books" xmlUrl="https://www.publicbooks.org/feed/" htmlUrl="https://www.publicbooks.org/"/>
+      <outline type="rss" text="Standard Ebooks (New Releases)" title="Standard Ebooks (New Releases)" xmlUrl="https://standardebooks.org/feeds/rss/new-releases" htmlUrl="https://standardebooks.org/"/>
+      <outline type="rss" text="Project Gutenberg (New eBooks)" title="Project Gutenberg (New eBooks)" xmlUrl="https://www.gutenberg.org/cache/epub/feeds/today.rss" htmlUrl="https://www.gutenberg.org/"/>
+    </outline>
+    <outline text="Society &amp; Current Affairs" title="Society &amp; Current Affairs">
+      <outline type="rss" text="The Conversation - Global" title="The Conversation - Global" xmlUrl="https://theconversation.com/global/articles.atom" htmlUrl="https://theconversation.com/global"/>
+      <outline type="rss" text="The Conversation - India" title="The Conversation - India" xmlUrl="https://theconversation.com/in/articles.atom" htmlUrl="https://theconversation.com/in"/>
+      <outline type="rss" text="The India Forum" title="The India Forum" xmlUrl="https://www.theindiaforum.in/rss.xml" htmlUrl="https://www.theindiaforum.in/"/>
+      <outline type="rss" text="Arts &amp; Letters Daily" title="Arts &amp; Letters Daily" xmlUrl="https://www.aldaily.com/feed/" htmlUrl="https://www.aldaily.com/"/>
+    </outline>
+    <outline text="Religion &amp; Comparative Thought" title="Religion &amp; Comparative Thought">
+      <outline type="rss" text="The Revealer" title="The Revealer" xmlUrl="https://therevealer.org/feed/" htmlUrl="https://therevealer.org/"/>
+    </outline>
+  </body>
+</opml>
