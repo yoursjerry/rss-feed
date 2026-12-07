@@ -12,6 +12,7 @@ import concurrent.futures
 import html
 import os
 import re
+import time
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import format_datetime
@@ -25,18 +26,24 @@ OPML_PATH = Path("feeds.opml")
 OUTPUT_DIR = Path("public")
 FEED_TITLE = "Combined Digital Reading Library"
 FEED_DESCRIPTION = "Merged RSS feed generated automatically from feeds.opml."
-MAX_ITEMS_PER_FEED = 5      # Prevents high-volume feeds from drowning out weekly magazines
-MAX_TOTAL_ITEMS = 200       # Maximum items kept in the final merged RSS
-REQUEST_TIMEOUT = 15        # Seconds per feed request
-MAX_WORKERS = 12            # Parallel fetch threads
+MAX_ITEMS_PER_FEED = 5
+MAX_TOTAL_ITEMS = 200
+REQUEST_TIMEOUT = 15
+MAX_WORKERS = 12
 
-USER_AGENT = (
-    "Mozilla/5.0 (compatible; ReadingLibraryRSSMerger/1.0; "
-    "+https://github.com)"
-)
+# Realistic browser headers to avoid 406 Not Acceptable and simple User-Agent blocks
+HEADERS = {
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) "
+        "Chrome/131.0.0.0 Safari/537.36"
+    ),
+    "Accept": "*/*",
+    "Accept-Language": "en-US,en;q=0.9",
+}
 
-# Remove illegal XML 1.0 control characters
 _INVALID_XML_RE = re.compile(r"[\x00-\x08\x0B\x0C\x0E-\x1F\x7F]")
+_UNESCAPED_AMP_RE = re.compile(r"&(?!#\d+;|#x[0-9a-fA-F]+;|[a-zA-Z][a-zA-Z0-9]+;)")
 
 
 def clean_xml_text(value: str | None) -> str:
@@ -99,19 +106,36 @@ def extract_summary(entry: Any) -> str:
     return clean_xml_text(entry.get("description", ""))
 
 
+def fetch_with_retry(url: str) -> requests.Response:
+    last_exc: Exception | None = None
+    for attempt in range(2):
+        try:
+            resp = requests.get(url, headers=HEADERS, timeout=REQUEST_TIMEOUT)
+            resp.raise_for_status()
+            return resp
+        except Exception as exc:
+            last_exc = exc
+            if attempt == 0:
+                time.sleep(1.0)
+    assert last_exc is not None
+    raise last_exc
+
+
 def fetch_single_feed(feed_info: dict[str, str]) -> dict[str, Any]:
     url = feed_info["xmlUrl"]
-    headers = {
-        "User-Agent": USER_AGENT,
-        "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.8",
-    }
     try:
-        resp = requests.get(url, headers=headers, timeout=REQUEST_TIMEOUT)
-        resp.raise_for_status()
-        parsed = feedparser.parse(resp.content)
+        resp = fetch_with_retry(url)
+        raw = resp.content
+        parsed = feedparser.parse(raw)
+
+        # Fallback for mildly malformed XML (e.g., stray unescaped ampersands)
+        if not parsed.entries:
+            text = raw.decode(resp.encoding or "utf-8", errors="replace")
+            sanitized = _UNESCAPED_AMP_RE.sub("&amp;", _INVALID_XML_RE.sub("", text))
+            parsed = feedparser.parse(sanitized)
 
         if not parsed.entries:
-            reason = "No entries found (URL may not be a valid RSS/Atom feed)"
+            reason = "No entries currently published"
             if parsed.bozo and parsed.bozo_exception:
                 reason = f"Parse error: {parsed.bozo_exception}"
             return {"feed": feed_info, "ok": False, "error": reason, "items": []}
